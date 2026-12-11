@@ -22,3 +22,5 @@ services:
       - /mnt/wslg:/mnt/wslg
 
     working_dir: /workspace
+    
+    network_mode: host
