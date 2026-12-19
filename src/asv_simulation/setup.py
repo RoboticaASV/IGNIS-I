@@ -25,6 +25,8 @@ setup(
     entry_points={
         'console_scripts': [
 	'fake_gps_bridge = asv_simulation.fake_gps_bridge:main',
+	'fake_sensors_bridge = asv_simulation.fake_sensors_bridge:main',
+	'asv_visualizer = asv_simulation.asv_visualizer:main',
         ],
     },
 )
