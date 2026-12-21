@@ -13,5 +13,6 @@ RUN apt update && apt install -y \
 WORKDIR /workspace
 
 RUN echo "source /opt/ros/jazzy/setup.bash" >> /root/.bashrc
+RUN echo "if [ -f /workspace/install/setup.bash ]; then source /workspace/install/setup.bash; fi" >> /root/.bashrc
 
 CMD ["bash"]
