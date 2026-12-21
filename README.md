@@ -52,7 +52,7 @@ Desarrollar una plataforma ASV modular basada en ROS 2 que permita integrar simu
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/robotica-asv/loyola-asv.git
+git clone https://github.com/RoboticaASV/IGNIS-I.git
 cd loyola-asv
 ```
 
